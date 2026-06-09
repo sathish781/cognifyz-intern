@@ -1,0 +1,385 @@
+/* ==========================================
+   CUSTOM CSS FOR LEVEL 2
+   Integrating Bootstrap 5 with Custom Styles
+   ========================================== */
+
+:root {
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --primary-soft: rgba(37, 99, 235, 0.08);
+    --indigo: #4f46e5;
+    --indigo-soft: rgba(79, 70, 229, 0.08);
+    --success: #10b981;
+    --success-soft: rgba(16, 185, 129, 0.08);
+    --slate-800: #1e293b;
+    --slate-900: #0f172a;
+    --slate-300: #cbd5e1;
+    --border-color: #f1f5f9;
+    --card-bg: #ffffff;
+    --font-family: 'Plus Jakarta Sans', sans-serif;
+    --shadow: 0 4px 6px -1px rgba(0,0,0,0.05), 0 2px 4px -2px rgba(0,0,0,0.05);
+    --shadow-lg: 0 20px 25px -5px rgba(0,0,0,0.08), 0 8px 10px -6px rgba(0,0,0,0.08);
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: #f8fafc;
+    color: #334155;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ==========================================
+   CUSTOM RESPONSIVE NAVIGATION BAR (CSS Hamburger)
+   ========================================== */
+
+.custom-navbar {
+    background-color: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #1e293b;
+    padding: 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1050;
+}
+
+.nav-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.custom-navbar .logo {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 22px;
+    text-decoration: none;
+    letter-spacing: -0.5px;
+    transition: var(--transition);
+}
+
+.custom-navbar .logo span {
+    color: var(--primary);
+}
+
+.custom-navbar .logo:hover {
+    opacity: 0.9;
+}
+
+/* Hide checkbox for hamburger mechanism */
+.menu-checkbox {
+    display: none;
+}
+
+/* Navbar Links */
+.custom-navbar .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.custom-navbar .nav-link {
+    color: #94a3b8;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+    transition: var(--transition);
+    padding: 6px 0;
+    position: relative;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+    color: #ffffff;
+}
+
+.custom-navbar .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--primary);
+    transition: var(--transition);
+}
+
+.custom-navbar .nav-link.active::after,
+.custom-navbar .nav-link:hover::after {
+    width: 100%;
+}
+
+/* Hamburger button design */
+.hamburger-btn {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 24px;
+    height: 18px;
+    cursor: pointer;
+    z-index: 1100;
+}
+
+.hamburger-btn span {
+    display: block;
+    height: 2px;
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 4px;
+    transition: var(--transition);
+}
+
+/* ==========================================
+   BOOTSTRAP 5 CONTAINER ADJUSTMENTS & UTILS
+   ========================================== */
+
+.bg-primary-soft {
+    background-color: var(--primary-soft);
+}
+
+.bg-indigo {
+    background-color: var(--indigo) !important;
+}
+
+.text-indigo {
+    color: var(--indigo) !important;
+}
+
+.font-semibold {
+    font-weight: 600;
+}
+
+.font-sm {
+    font-size: 13.5px;
+}
+
+.section-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--slate-800);
+    letter-spacing: -0.5px;
+    margin-bottom: 12px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 3px;
+    background-color: var(--primary);
+    border-radius: 2px;
+}
+
+/* ==========================================
+   CARDS COMPONENT (Customized Bootstrap Card)
+   ========================================== */
+
+.custom-card {
+    background-color: var(--card-bg);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.custom-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+}
+
+.card-img-wrapper {
+    position: relative;
+    overflow: hidden;
+    height: 220px;
+}
+
+.card-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.custom-card:hover .card-img-wrapper img {
+    transform: scale(1.06);
+}
+
+.card-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    color: #ffffff;
+    padding: 6px 12px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+}
+
+.btn-card {
+    border: 1px solid var(--slate-300);
+    color: var(--slate-800);
+    font-weight: 600;
+    font-size: 14.5px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: var(--transition);
+    background: transparent;
+}
+
+.btn-card:hover {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: #ffffff;
+}
+
+/* ==========================================
+   RESPONSIVE GRID LAYOUT (Core Technologies)
+   ========================================== */
+
+.tech-box {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 40px 20px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    height: 100%;
+}
+
+.tech-box:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+}
+
+.tech-icon {
+    font-size: 38px;
+    margin-bottom: 20px;
+    display: inline-block;
+    transition: var(--transition);
+}
+
+.tech-html .tech-icon {
+    color: #e34c26;
+}
+
+.tech-css .tech-icon {
+    color: #264de4;
+}
+
+.tech-js .tech-icon {
+    color: #f7df1e;
+}
+
+.tech-box:hover .tech-icon {
+    transform: scale(1.15) rotate(5deg);
+}
+
+.tech-box h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: var(--slate-800);
+}
+
+/* Footer Style */
+.footer {
+    background-color: var(--slate-900);
+    color: #64748b;
+}
+
+/* ==========================================
+   CSS MEDIA QUERIES (Custom Responsiveness)
+   ========================================== */
+
+@media screen and (max-width: 768px) {
+    /* Show mobile hamburger navigation button */
+    .hamburger-btn {
+        display: flex;
+    }
+
+    /* Transform mobile nav links into mobile panel */
+    .custom-navbar .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: rgba(15, 23, 42, 0.98);
+        border-top: 1px solid #1e293b;
+        position: absolute;
+        top: 66px; /* height of header */
+        left: 0;
+        padding: 20px 0;
+        text-align: center;
+        gap: 15px;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+        animation: slideDown 0.3s ease-out forwards;
+    }
+
+    .custom-navbar .nav-link {
+        display: block;
+        padding: 8px 0;
+        width: 100%;
+        font-size: 17px;
+    }
+
+    .custom-navbar .nav-link::after {
+        display: none; /* remove hover line indicator on mobile */
+    }
+
+    /* Display navbar links when checkbox is clicked */
+    .menu-checkbox:checked ~ .nav-links {
+        display: flex;
+    }
+
+    /* Animate Hamburger lines to form "X" when clicked */
+    .menu-checkbox:checked ~ .hamburger-btn span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .menu-checkbox:checked ~ .hamburger-btn span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-checkbox:checked ~ .hamburger-btn span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* Layout responsive overrides */
+    .section-title {
+        font-size: 24px;
+    }
+
+    .tech-box {
+        padding: 30px 15px;
+    }
+}
+
+/* Animation definition */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}

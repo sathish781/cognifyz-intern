@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cognifyz Technologies - Web Developer Internship Program</title>
+    <!-- Google Fonts: Outfit & Inter for high-end SaaS feel -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 Framework -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Custom external styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Responsive Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top main-nav">
+        <div class="container">
+            <a class="navbar-brand logo" href="#">
+                Cognifyz<span>.</span>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#internshipNav" aria-controls="internshipNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="internshipNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#overview">Overview</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#benefits">Benefits</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#qualifications">Qualifications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#slideshow">Highlights</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <button class="btn btn-apply-nav px-4 py-2" onclick="openApplyModal()">Apply Now</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <div class="hero-glow"></div>
+        <div class="container text-center">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <span class="badge hero-badge mb-3">EXCEPTIONAL OPPORTUNITY</span>
+                    <h1 class="hero-title">
+                        Web Developer Internship Opportunities at <span class="gradient-text">Cognifyz Technologies</span>
+                    </h1>
+                    <p class="hero-subtitle text-muted mt-3 mb-5 mx-auto">
+                        Launch your engineering career under guided industrial training. Work on live projects, build responsive frontend frameworks, and design future-proof software.
+                    </p>
+                    <div class="d-flex justify-content-center gap-3 flex-wrap">
+                        <button class="btn btn-primary-gradient btn-lg px-5 py-3" onclick="openApplyModal()">Apply Now <i class="bi bi-rocket-takeoff ms-2"></i></button>
+                        <a href="#overview" class="btn btn-outline-light btn-lg px-4 py-3">Learn More <i class="bi bi-chevron-down ms-2"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Internship Overview Section -->
+    <section id="overview" class="py-5 section-block">
+        <div class="container py-4">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <span class="text-primary fw-bold tracking-wide text-uppercase">Program Overview</span>
+                    <h2 class="section-heading mt-2 mb-4">Kickstart Your Tech Career</h2>
+                    <p class="text-muted mb-4 lead">
+                        At Cognifyz Technologies, we bridge the gap between classroom theory and commercial development. Our web development internship is structured to expose you to practical workflows and technologies.
+                    </p>
+                    <p class="text-muted mb-4">
+                        You will design high-fidelity components, configure layouts, consume dynamic APIs, and understand advanced state management. By the end of this program, you will possess a standout portfolio of responsive projects.
+                    </p>
+                    <div class="overview-stats d-flex gap-4">
+                        <div class="stat-item">
+                            <h3 class="stat-number">100%</h3>
+                            <p class="stat-label">Practical Tasks</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number">1-on-1</h3>
+                            <p class="stat-label">Mentorship</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number">Verified</h3>
+                            <p class="stat-label">Certificates</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="overview-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Team Collaboration" class="img-fluid rounded-4 shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internship Benefits Section -->
+    <section id="benefits" class="py-5 bg-gradient-soft section-block">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <span class="text-primary fw-bold tracking-wide text-uppercase">What You Receive</span>
+                <h2 class="section-heading mt-2">Internship Benefits</h2>
+                <p class="text-muted mx-auto" style="max-width: 500px;">
+                    We invest in our interns. Discover the perks of completing your training with Cognifyz.
+                </p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Benefit Card 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="benefit-card h-100 p-4">
+                        <div class="benefit-icon bg-primary-soft text-primary"><i class="bi bi-briefcase"></i></div>
+                        <h4 class="benefit-title">Real-World Projects</h4>
+                        <p class="benefit-desc text-muted">Solve corporate requirements and build live applications to showcase on your CV.</p>
+                    </div>
+                </div>
+                <!-- Benefit Card 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="benefit-card h-100 p-4">
+                        <div class="benefit-icon bg-indigo-soft text-indigo"><i class="bi bi-people"></i></div>
+                        <h4 class="benefit-title">Direct Mentorship</h4>
+                        <p class="benefit-desc text-muted">Interact with senior frontend developers to debug errors and learn best conventions.</p>
+                    </div>
+                </div>
+                <!-- Benefit Card 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="benefit-card h-100 p-4">
+                        <div class="benefit-icon bg-success-soft text-success"><i class="bi bi-patch-check"></i></div>
+                        <h4 class="benefit-title">Industry Certificate</h4>
+                        <p class="benefit-desc text-muted">Receive a highly recognized completion certificate and recommendation letter.</p>
+                    </div>
+                </div>
+                <!-- Benefit Card 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="benefit-card h-100 p-4">
+                        <div class="benefit-icon bg-danger-soft text-danger"><i class="bi bi-clock-history"></i></div>
+                        <h4 class="benefit-title">Flexible Schedules</h4>
+                        <p class="benefit-desc text-muted">Manage academic deliverables and exams easily with remote work options.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qualifications Section -->
+    <section id="qualifications" class="py-5 section-block">
+        <div class="container py-4">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 order-lg-2">
+                    <span class="text-primary fw-bold tracking-wide text-uppercase">Who We Are Looking For</span>
+                    <h2 class="section-heading mt-2 mb-4">Qualifications & Requirements</h2>
+                    <p class="text-muted mb-4">
+                        We value curiosity, eagerness to learn, and foundational programming logic over exhaustive experience. Candidates should meet the following specifications:
+                    </p>
+                    
+                    <ul class="qualification-list p-0">
+                        <li>
+                            <i class="bi bi-check-circle-fill text-primary"></i>
+                            <div>
+                                <strong>Basic Frontend Stack:</strong> Foundational familiarity with HTML5 tags, CSS3 styles, and ES6 JavaScript loops.
+                            </div>
+                        </li>
+                        <li>
+                            <i class="bi bi-check-circle-fill text-primary"></i>
+                            <div>
+                                <strong>Responsive Mindset:</strong> Awareness of Flexbox, Bootstrap grids, or media query principles.
+                            </div>
+                        </li>
+                        <li>
+                            <i class="bi bi-check-circle-fill text-primary"></i>
+                            <div>
+                                <strong>Problem Solving:</strong> Ability to logically approach debugging, write clean loops, and organize directories.
+                            </div>
+                        </li>
+                        <li>
+                            <i class="bi bi-check-circle-fill text-primary"></i>
+                            <div>
+                                <strong>Communication:</strong> Proactive updates, participation in sprint chats, and receptive to constructive reviews.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-6 order-lg-1">
+                    <div class="qualifications-box p-5">
+                        <div class="icon-header mb-4"><i class="bi bi-mortarboard-fill"></i></div>
+                        <h3 class="fw-bold mb-3 text-slate-800">Academic Background</h3>
+                        <p class="text-muted font-sm mb-4">
+                            Open to students pursuing degrees in Computer Science, Information Technology, Software Engineering, or equivalent coding bootcamps. Self-taught developers are highly welcome to apply!
+                        </p>
+                        <hr class="my-4">
+                        <div class="d-flex align-items-center gap-3">
+                            <i class="bi bi-info-circle text-primary fs-4"></i>
+                            <span class="text-muted font-sm">No prior corporate experience is mandatory. We provide thorough onboarding.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Gallery with Custom Zoom Enlarge Effect -->
+    <section id="gallery" class="py-5 bg-gradient-soft section-block">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <span class="text-primary fw-bold tracking-wide text-uppercase">Vibrant Community</span>
+                <h2 class="section-heading mt-2">Internship Gallery</h2>
+                <p class="text-muted mx-auto" style="max-width: 500px;">
+                    Take a glance at our developers designing software, collaborating, and learning. Click to zoom in.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Gallery Item 1 -->
+                <div class="col-6 col-md-4">
+                    <div class="gallery-item-wrapper" onclick="openLightbox(this)">
+                        <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=600&q=80" alt="UI Planning & Collaboration" class="gallery-thumb img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="bi bi-zoom-in"></i>
+                            <span>View Concept</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 2 -->
+                <div class="col-6 col-md-4">
+                    <div class="gallery-item-wrapper" onclick="openLightbox(this)">
+                        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=600&q=80" alt="Agile Standup Discussion" class="gallery-thumb img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="bi bi-zoom-in"></i>
+                            <span>Workspace</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 3 -->
+                <div class="col-6 col-md-4">
+                    <div class="gallery-item-wrapper" onclick="openLightbox(this)">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="Code Refactoring" class="gallery-thumb img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="bi bi-zoom-in"></i>
+                            <span>Refactoring Code</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 4 -->
+                <div class="col-6 col-md-4">
+                    <div class="gallery-item-wrapper" onclick="openLightbox(this)">
+                        <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=600&q=80" alt="Developer Dashboard" class="gallery-thumb img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="bi bi-zoom-in"></i>
+                            <span>Interface Design</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 5 -->
+                <div class="col-6 col-md-4">
+                    <div class="gallery-item-wrapper" onclick="openLightbox(this)">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=600&q=80" alt="Group Training Workshop" class="gallery-thumb img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="bi bi-zoom-in"></i>
+                            <span>Team Training</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 6 -->
+                <div class="col-6 col-md-4">
+                    <div class="gallery-item-wrapper" onclick="openLightbox(this)">
+                        <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=600&q=80" alt="Milestone Celebration" class="gallery-thumb img-fluid">
+                        <div class="gallery-overlay">
+                            <i class="bi bi-zoom-in"></i>
+                            <span>Celebrations</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Modal Popup for Enlarging Gallery Images -->
+    <div id="galleryLightbox" class="lightbox-modal" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <div class="lightbox-content-wrapper" onclick="event.stopPropagation()">
+            <img id="lightboxImage" src="" alt="Enlarged gallery view">
+            <p id="lightboxCaption" class="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <!-- Automatic Image Slideshow (Native Custom Slider Implementation) -->
+    <section id="slideshow" class="py-5 section-block">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <span class="text-primary fw-bold tracking-wide text-uppercase">Tech Spotlights</span>
+                <h2 class="section-heading mt-2">Internship Highlights</h2>
+                <p class="text-muted mx-auto" style="max-width: 500px;">
+                    Take a slide look into our frontend core training topics, updated weekly.
+                </p>
+            </div>
+
+            <!-- Custom Built Javascript Slideshow Container -->
+            <div class="custom-slideshow-container mx-auto">
+                <!-- Slide Item 1 -->
+                <div class="slideshow-slide active-slide">
+                    <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=1000&q=80" alt="UI Design Practice">
+                    <div class="slide-caption">
+                        <h3>Interactive Prototype Design</h3>
+                        <p>Learn user journey maps and responsive screen layouts before drafting code modules.</p>
+                    </div>
+                </div>
+                <!-- Slide Item 2 -->
+                <div class="slideshow-slide">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80" alt="Code Optimization">
+                    <div class="slide-caption">
+                        <h3>Clean Coding & Refactoring</h3>
+                        <p>Write standard CSS variables, responsive utility files, and optimize bundle load performance.</p>
+                    </div>
+                </div>
+                <!-- Slide Item 3 -->
+                <div class="slideshow-slide">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=80" alt="GitHub Workflows">
+                    <div class="slide-caption">
+                        <h3>Version Control & Deployment</h3>
+                        <p>Master Git branch merges, pull reviews, continuous integration, and net deployments.</p>
+                    </div>
+                </div>
+
+                <!-- Slide Navigation Arrows -->
+                <button class="slide-nav prev-slide" onclick="changeSlide(-1)">&#10094;</button>
+                <button class="slide-nav next-slide" onclick="changeSlide(1)">&#10095;</button>
+
+                <!-- Slide Dots/Indicators -->
+                <div class="slide-indicators-group">
+                    <span class="slide-dot active-dot" onclick="setSlide(0)"></span>
+                    <span class="slide-dot" onclick="setSlide(1)"></span>
+                    <span class="slide-dot" onclick="setSlide(2)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ready to Apply Segment -->
+    <section class="apply-banner py-5 text-center text-white position-relative overflow-hidden">
+        <div class="banner-overlay"></div>
+        <div class="container py-4 position-relative z-3">
+            <h2 class="fw-bold display-6 mb-3">Begin Your Web Development Journey Today</h2>
+            <p class="mx-auto lead mb-4 text-white-50" style="max-width: 600px;">
+                Secure your slot in the upcoming cohort at Cognifyz. Seats are allocated on a rolling basis.
+            </p>
+            <button class="btn btn-light-brand btn-lg px-5 py-3 fw-bold" onclick="openApplyModal()">Apply Now <i class="bi bi-arrow-right ms-2"></i></button>
+        </div>
+    </section>
+
+    <!-- Professional Application Modal Form -->
+    <div id="applyModal" class="apply-modal-wrapper" onclick="closeApplyModal()">
+        <div class="apply-modal-content" onclick="event.stopPropagation()">
+            <div class="modal-header-custom">
+                <h3 class="fw-bold mb-1 text-white">Internship Application Form</h3>
+                <p class="mb-0 text-white-50 font-sm">Cognifyz Web Developer Internship Program</p>
+                <button class="close-modal-btn" onclick="closeApplyModal()">&times;</button>
+            </div>
+            <div class="modal-body-custom p-4">
+                <form id="internshipApplicationForm" onsubmit="submitApplication(event)">
+                    <div class="mb-3">
+                        <label for="fullName" class="form-label font-semibold text-slate-800">Full Name *</label>
+                        <input type="text" class="form-control form-input" id="fullName" placeholder="e.g. Rahul Sharma" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="emailAddr" class="form-label font-semibold text-slate-800">Email Address *</label>
+                        <input type="email" class="form-control form-input" id="emailAddr" placeholder="e.g. rahul@example.com" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="phoneNum" class="form-label font-semibold text-slate-800">Contact Number *</label>
+                        <input type="tel" class="form-control form-input" id="phoneNum" placeholder="e.g. +91 98765 43210" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="techSkills" class="form-label font-semibold text-slate-800">Preferred Technologies *</label>
+                        <select class="form-select form-input" id="techSkills" required>
+                            <option value="" disabled selected>Select primary stack</option>
+                            <option value="Frontend HTML/CSS/JS">Frontend (HTML5, CSS3, Vanilla JS)</option>
+                            <option value="Bootstrap & Frameworks">Bootstrap & Web Frameworks</option>
+                            <option value="Fullstack JavaScript">Fullstack (Node, React, Express)</option>
+                        </select>
+                    </div>
+                    <div class="mb-4">
+                        <label for="githubProfile" class="form-label font-semibold text-slate-800">GitHub Profile Link (Optional)</label>
+                        <input type="url" class="form-control form-input" id="githubProfile" placeholder="https://github.com/RahulTech">
+                    </div>
+                    <button type="submit" class="btn btn-primary-gradient w-100 py-3 fw-bold">Submit Application <i class="bi bi-send-fill ms-2"></i></button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Application Success Toast Notification -->
+    <div class="toast-notification" id="successToast">
+        <div class="toast-body">
+            <i class="bi bi-patch-check-fill toast-icon"></i>
+            <div class="toast-content">
+                <strong class="toast-title">Application Submitted!</strong>
+                <span class="toast-desc">Thank you. Cognifyz recruiters will contact you shortly.</span>
+            </div>
+            <button class="toast-close" onclick="closeToast()">&times;</button>
+        </div>
+    </div>
+
+    <!-- Footer with Contact Details -->
+    <footer class="main-footer py-5 text-white">
+        <div class="container">
+            <div class="row g-4 justify-content-between mb-5">
+                <div class="col-lg-4">
+                    <a href="#" class="logo text-white text-decoration-none d-block mb-3">
+                        Cognifyz<span>.</span>
+                    </a>
+                    <p class="text-muted font-sm" style="max-width: 320px;">
+                        Cognifyz Technologies is a technology services firm dedicated to training developers, designing systems, and offering software solutions globally.
+                    </p>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="footer-section-title fw-bold text-white mb-3">Navigation</h5>
+                    <ul class="footer-links p-0">
+                        <li><a href="#overview">Overview</a></li>
+                        <li><a href="#benefits">Benefits</a></li>
+                        <li><a href="#qualifications">Qualifications</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#slideshow">Highlights</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-4" id="contact-details">
+                    <h5 class="footer-section-title fw-bold text-white mb-3">Contact Details</h5>
+                    <ul class="contact-info-list p-0">
+                        <li>
+                            <i class="bi bi-envelope-fill text-primary"></i>
+                            <a href="mailto:contact@cognifyz.com">contact@cognifyz.com</a>
+                        </li>
+                        <li>
+                            <i class="bi bi-globe text-primary"></i>
+                            <a href="https://www.cognifyz.com" target="_blank" rel="noopener noreferrer">www.cognifyz.com</a>
+                        </li>
+                        <li>
+                            <i class="bi bi-linkedin text-primary"></i>
+                            <a href="https://linkedin.com/company/cognifyz-technologies" target="_blank" rel="noopener noreferrer">@cognifyz-Technologies</a>
+                        </li>
+                        <li>
+                            <i class="bi bi-geo-alt-fill text-primary"></i>
+                            <span>Corporate Headquarters, India</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="border-secondary my-4">
+            
+            <div class="row align-items-center justify-content-between">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0 text-muted font-sm">&copy; 2026 Cognifyz Technologies. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+                    <div class="footer-social-icons">
+                        <a href="https://linkedin.com/company/cognifyz-technologies" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                        <a href="mailto:contact@cognifyz.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom scripts file -->
+    <script src="script.js"></script>
+</body>
+</html>
